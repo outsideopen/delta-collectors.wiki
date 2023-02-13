@@ -25,10 +25,10 @@ iwctl
 # Inside the iwd console
 station device wlan0 set-property Powered on # Probably not neccessary
 
-station station wlan0 scan                   # Scan available networks
-station station wlan0 get-networks           # List available networks
-station station wlan0 connect "NETWORK"      # Connect to desired network
-station station wlan0 show                   # Confirm  that you are connected
+station wlan0 scan                           # Scan available networks
+station wlan0 get-networks                   # List available networks
+station wlan0 connect "NETWORK"              # Connect to desired network
+station wlan0 show                           # Confirm  that you are connected
 ```
 
 
