@@ -15,6 +15,15 @@ apt-get install iwd
 systemctl stop wpa_supplicant.service
 systemctl disable wpa_supplicant.service
 
+# On Ubuntu, apparmor is installed by default, and this could interfere with the collector. You will see this error:
+# dbus.exceptions.DBusException: org.freedesktop.DBus.Error.AccessDenied: An AppArmor policy prevents this sender from sending this message to this recipient
+#
+# The current, solution is to uninstall apparmor (Information on how to fix the policy, without uninstalling would be much appreciated)
+systemctl stop apparmor.service
+systemctl disable apparmor.service
+apt-get remove apparmor
+
+
 # Start/Enable iwd
 systemctl start iwd.service
 systemctl enable iwd.service
